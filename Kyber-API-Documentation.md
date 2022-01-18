@@ -62,7 +62,7 @@ Errors:<br/>
 
 ### 3. Current server:
 Url:<br/>
-[`https://kyber.gg/api/config/play`](https://kyber.gg/api/config/play)
+[`https://kyber.gg/api/config`](https://kyber.gg/api/config/play)
 
 Type:<br/> 
 `GET`
