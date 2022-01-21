@@ -414,7 +414,6 @@ Response:
 
 ### Find an appointment
 
-### Patient's Appointments
 Url:<br/>
 [`https://gorzdrav.spb.ru/_api/api/v2/appointments?lpuId={lpuId}&patientId={patientId}`](https://gorzdrav.spb.ru/_api/api/v2/appointments?lpuId={lpuId}&patientId={patientId})
 
