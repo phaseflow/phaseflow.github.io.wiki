@@ -1,6 +1,6 @@
 # KYBER API
 
-This is the summary of an Kyber API for creating private [Star Wars™](https://www.starwars.com/): [Battlefront II™](https://www.ea.com/ru-ru/games/starwars/battlefront/star-wars-battlefront-2) servers
+This is the summary of the Kyber API for creating private [Star Wars™](https://www.starwars.com/): [Battlefront II™](https://www.ea.com/ru-ru/games/starwars/battlefront/star-wars-battlefront-2) servers
 
 ## Endpoints
 ### 1. Get a list of servers
