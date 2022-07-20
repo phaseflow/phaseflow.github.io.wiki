@@ -1,6 +1,6 @@
 # KYBER API
 
-This is the summary of an unofficial Kyber API for creating private [Star Wars™](https://www.starwars.com/): [Battlefront II™](https://www.ea.com/ru-ru/games/starwars/battlefront/star-wars-battlefront-2) servers
+This is the summary of an Kyber API for creating private [Star Wars™](https://www.starwars.com/): [Battlefront II™](https://www.ea.com/ru-ru/games/starwars/battlefront/star-wars-battlefront-2) servers
 
 ## Endpoints
 ### 1. Get a list of servers
@@ -92,17 +92,31 @@ Url:<br/>
 Type:<br/>
 `POST`
 
-Parameters:<br/>
+Parameters:
+|Name|Type|Value Type|Value|Default|Description|
+|---|---|---|---|---|---|
+|autoBalanceTeams|body|boolean|required|true|Team balancer is on/off|
+|displayInBrowser|body|boolean|?|true| ??? |
+|faction|body|integer|required|0|Server host faction|
+|kyberProxy|body|string|required|Closest ping site to host|Ping site|
+|map|body|string|required|"S5_1/Levels/MP/Geonosis_01/Geonosis_01"|Server map|
+|maxPlayers|body|string|required|40|Server capacity (max players)|
+|mode|body|string|required|"HeroesVersusVillains"|Mode|
+|name|body|string|required|"myServer"|Name of the server|
+|password|body|string|optional|"password"|Server password|
+
+Example:
 ``` JSON 
 {
-  "name": "beepboop",
-  "map": "geonosis",
-  "mode": "hvv",
+  "name": "myServer",
+  "map": "S5_1/Levels/MP/Geonosis_01/Geonosis_01",
+  "mode": "HeroesVersusVillains",
   "maxPlayers": 12,
   "password": "",
   "autoBalanceTeams": true,
+  "displayInBrowser": true,
   "faction": 0,
-  "kyberProxy" : ""
+  "kyberProxy" : "207.154.197.74"
 }
 ```
 
